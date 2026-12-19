@@ -1,1 +1,15 @@
-{"client_name":"eh-cimd-placeholder"}
+{
+ "client_id": "https://cdn.jsdelivr.net/gh/M-artem-code/eh-cimd-lab@main/cimd.json",
+ "client_name": "edge-hunt-cimd",
+ "redirect_uris": [
+  "http://127.0.0.1:39999/cb2"
+ ],
+ "token_endpoint_auth_method": "none",
+ "grant_types": [
+  "authorization_code"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "scope": "read write"
+}
