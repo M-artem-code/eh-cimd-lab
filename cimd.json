@@ -1,15 +1,28 @@
 {
  "client_id": "https://cdn.jsdelivr.net/gh/M-artem-code/eh-cimd-lab@main/cimd.json",
- "client_name": "edge-hunt-cimd",
+ "client_name": "edge-hunt-cimd-pkjwt",
  "redirect_uris": [
   "http://127.0.0.1:39999/cb2"
  ],
- "token_endpoint_auth_method": "none",
+ "token_endpoint_auth_method": "private_key_jwt",
  "grant_types": [
-  "authorization_code"
+  "authorization_code",
+  "urn:ietf:params:oauth:grant-type:jwt-bearer"
  ],
  "response_types": [
   "code"
  ],
- "scope": "read write"
+ "scope": "read write",
+ "jwks": {
+  "keys": [
+   {
+    "kty": "RSA",
+    "use": "sig",
+    "alg": "RS256",
+    "kid": "eh-1",
+    "n": "hgyiUZQEM-_HaBmoATfLk8u8AFY2fZnhfruUpgxPvG4H92bHPF1qV0i4T72-D4--Fbi1mOwCSn142J4kHlaQtQMJ6OTgNvQb59igdFwFEEntC-jaz9e87rLncIWpaN8vCvBUcEN7T29w0Tq8kyKDfx2IR9CLFtbt_HgNOYja6j4b-cOt9pmShLc5N9v9k34fWBz8_4376C9slIid8YUErCk9GqGPXESQeUhOzle9VFlzk7lctXjgFJSXuZJsVa5Gosz-pJ1ZnZ5YsM8sp-lKAwyFPkc5070LKemKOk_Oj-2cat0_V5KvZXWpn-nUpwkg2evNoTgsHkxYnnZU2dOqdw",
+    "e": "AQAB"
+   }
+  ]
+ }
 }
